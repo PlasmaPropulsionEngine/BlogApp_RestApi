@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: PersistentVolumeClaim  # Define a PersistentVolumeClaim
+metadata:
+  name: host-pvc  # Name of the PersistentVolumeClaim
+spec: 
+  accessModes:
+    - ReadWriteOnce  # Access mode
+  resources:
+    requests:
+      storage: 1Gi  # Storage capacity
+  volumeName: host-pv  # Name of the PersistentVolume
+  storageClassName: standard  # Storage class

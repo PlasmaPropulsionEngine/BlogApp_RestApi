@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: blogapp
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: blogapp
+  template:
+    metadata:
+      labels:
+        app: blogapp
+    spec:
+      containers:
+        - name: blogapp
+          image: karanai/projects:blogapp_0.4  # Replace with your Docker image
+          ports:
+            - containerPort: 9092
+          envFrom:
+            - configMapRef:
+                name: blogapp-config
+            - secretRef:
+                name: mysql-secret
+
+---
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: blogapp-service
+spec:
+  selector:
+    app: blogapp
+  ports:
+    - protocol: TCP
+      port: 80   # External port
+      targetPort: 9092  # Internal container port
+  type: LoadBalancer

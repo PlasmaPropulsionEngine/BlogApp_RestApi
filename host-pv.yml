@@ -1,0 +1,14 @@
+apiVersion: v1  # API version
+kind: PersistentVolume  # Define a PersistentVolume
+metadata:
+  name: host-pv  # Name of the PersistentVolume
+spec:
+  capacity:
+    storage: 1Gi  # Storage capacity
+  volumeMode: Filesystem  # Volume mode
+  accessModes:
+    - ReadWriteOnce  # Access mode
+  storageClassName: standard  # Correct storage class definition
+  hostPath:
+    path: /kubedata/data  # Path on the host machine
+    type: DirectoryOrCreate  # Type of the host path
