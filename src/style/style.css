@@ -1,0 +1,1355 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #343a40;
+}
+
+h1, h2 {
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Component Styles */
+.header {
+    background-color: #000000; /* Set header background to black */
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 24px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+}
+
+/* Dashboard Component Styles */
+.dashboard {
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    background: #f9f9f9; /* Light background color */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard h1 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 24px;
+    color: #343a40;
+}
+
+.dashboard ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.dashboard li {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+}
+
+.dashboard li h2 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+}
+
+.dashboard li p {
+    margin: 0;
+    font-size: 14px;
+    color: #495057;
+}
+
+.dashboard-content {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    font-size: 16px;
+    color: #495057;
+}
+
+.dashboard-content ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.dashboard-content li {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+}
+
+.dashboard-content li h2 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+}
+
+.dashboard-content li p {
+    margin: 0;
+    font-size: 14px;
+    color: #495057;
+}
+
+/* Register Component Styles */
+.register-container {
+    background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.register-container h1 {
+    color: #343a40;
+    margin-bottom: 20px;
+}
+
+.register-form .form-group {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    text-align: left;
+    padding: 5px; /* Add padding to create space between fields and the box */
+}
+
+.register-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #495057;
+}
+
+.register-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.register-form input:focus {
+    outline: none;
+    border-color: #80bdff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between; /* Ensure equal spacing between buttons */
+    gap: 10px; /* Add spacing between buttons */
+}
+
+.register-btn, .already-registered-btn {
+    display: block; /* Make the buttons block-level */
+    width: 48%; /* Equal width for both buttons */
+    background-color: #28a745; /* Green background for Register */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    margin-top: 10px; /* Add spacing between buttons */
+}
+
+.register-btn:hover {
+    background-color: #218838; /* Darker green on hover */
+}
+
+.already-registered-btn {
+    background-color: #dc3545; /* Red background for Already Registered */
+}
+
+.already-registered-btn:hover {
+    background-color: #c82333; /* Darker red on hover */
+}
+
+/* Dashboard Filter Section */
+.dashboard-filter-section {
+    width: 250px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-filter-section h3 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.filter-group {
+    margin-bottom: 15px;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.filter-dropdown {
+    width: 100%; /* Ensure dropdown spans the full width */
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    background-color: #ffffff; /* Set background color to white */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box; /* Include padding in width calculation */
+}
+
+.filter-dropdown:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.filter-dropdown:hover {
+    border-color: #0056b3;
+}
+
+/* Ensure proper spacing between dropdown and other elements */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Removed styles related to the Dashboard component */
+.dashboard {
+    display: none;
+}
+
+.dashboard-sidebar-box {
+    display: none;
+}
+
+.dashboard-sidebar {
+    display: none;
+}
+
+.dashboard-main-content {
+    display: none;
+}
+
+/* Removed search box and filter styles */
+.search-box {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search-box:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.search-btn {
+    margin-top: 10px;
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.search-btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+.posts-filter-section {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.posts-filter-section .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.filter-dropdown {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.filter-dropdown:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Add hover effect for dropdown */
+.filter-dropdown:hover {
+    border-color: #0056b3;
+}
+
+.category-dropdown {
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    display: none; /* Hide the dropdown */
+}
+
+.dashboard-title {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.dashboard-content {
+    flex: 1;
+    font-size: 16px;
+    color: #555;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.dashboard-button:hover {
+    background-color: #0056b3;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #000000; /* Set header background to black */
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.nav ul li {
+    display: inline;
+}
+
+.nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.nav ul li a:hover {
+    color: #ffdd57;
+}
+
+.forgot-password {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.forgot-password a {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav ul li a {
+        font-size: 0.9rem;
+    }
+}
+
+/* Posts Component Styles */
+.posts-cards-container {
+    /* Remove scroll and adjust spacing */
+    max-height: none; /* Remove height restriction */
+    overflow-y: visible; /* Remove vertical scrolling */
+    padding: 20px; /* Add padding for spacing */
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+.posts-cards {
+    display: flex; /* Use flex layout for consistent alignment */
+    flex-wrap: wrap; /* Allow wrapping of cards */
+    gap: 30px; /* Increase spacing between cards */
+    justify-content: center; /* Center the cards */
+}
+
+.post-card {
+    width: 100%; /* Full width */
+    max-width: 800px; /* Set a consistent maximum width */
+    margin: 0 auto; /* Center the card */
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 30px; /* Ensure consistent padding */
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card:hover {
+    transform: translateY(-5px); /* Lift the card on hover */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); /* Add a stronger shadow */
+}
+
+/* Responsive styles for smaller screens */
+@media (max-width: 768px) {
+    .posts-cards {
+        grid-template-columns: repeat(2, 1fr); /* Show 2 posts per row on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .posts-cards {
+        grid-template-columns: 1fr; /* Show 1 post per row on very small screens */
+    }
+}
+
+.no-results-message {
+    font-size: 18px;
+    color: #ff0000;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.single-post-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.single-post-card {
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.single-post-title {
+    font-size: 28px;
+    color: #343a40;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.single-post-content {
+    font-size: 16px;
+    color: #495057;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.single-post-meta {
+    font-size: 14px;
+    color: #6c757d;
+    margin-bottom: 10px;
+}
+
+.loading-message {
+    text-align: center;
+    font-size: 18px;
+    color: #007bff;
+    margin-top: 50px;
+}
+
+/* CreateBlog Component Styles */
+.create-blog-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.create-blog-form .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+    gap: 15px; /* Add spacing between input and button */
+}
+
+.create-blog-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #495057;
+}
+
+.create-blog-form input,
+.create-blog-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.create-blog-form textarea {
+    resize: vertical;
+    height: 200px;
+}
+
+.create-blog-form input:focus,
+.create-blog-form textarea:focus {
+    outline: none;
+    border-color: #80bdff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.save-blog-btn {
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.save-blog-btn:hover {
+    background-color: #0056b3;
+}
+
+.create-blog-btn {
+    margin-top: 20px;
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.create-blog-btn:hover {
+    background-color: #218838;
+}
+
+.description-preview {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    white-space: pre-wrap; /* Preserve line breaks */
+}
+
+.description-preview img {
+    display: block;
+    max-width: 100%;
+    margin: 10px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+textarea[name="description"] {
+    height: 200px;
+    resize: vertical;
+}
+
+.description-section {
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+}
+
+.description-section textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 14px;
+    resize: vertical;
+    margin-bottom: 10px;
+}
+
+.description-section textarea:focus {
+    outline: none;
+    border-color: #80bdff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.description-section img {
+    display: block;
+    max-width: 100%;
+    margin: 10px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.add-section-btn {
+    margin-top: 10px;
+    padding: 10px 15px;
+    font-size: 14px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.add-section-btn:hover {
+    background-color: #218838;
+}
+
+.description-container {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+}
+
+.description-textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 14px;
+    resize: vertical;
+    height: 300px; /* Increase height for a single unified area */
+    margin-bottom: 10px;
+}
+
+.description-textarea:focus {
+    outline: none;
+    border-color: #80bdff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.description-textarea img {
+    display: inline-block;
+    width: 80px;
+    height: 60px;
+    margin: 5px;
+    cursor: grab;
+}
+
+.description-textarea img.dragging {
+    opacity: 0.5;
+    cursor: grabbing;
+}
+
+.inserted-image {
+    display: block;
+    max-width: 100%;
+    margin: 10px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.context-menu {
+    position: absolute;
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    padding: 10px;
+}
+
+.context-menu button {
+    display: block;
+    width: 100%;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: left;
+}
+
+.context-menu button:hover {
+    background-color: #0056b3;
+}
+
+.description-editor {
+    width: 100%;
+    min-height: 300px;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #ffffff;
+    overflow-y: auto;
+    resize: vertical;
+}
+
+.description-editor:focus {
+    outline: none;
+    border-color: #80bdff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.draggable-image {
+    display: inline-block;
+    margin: 5px;
+    cursor: grab;
+}
+
+.draggable-image.dragging {
+    opacity: 0.5;
+    cursor: grabbing;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+    margin: 5px;
+}
+
+.draggable-image {
+    display: inline-block;
+    width: 80px;
+    height: 60px;
+    cursor: grab;
+}
+
+.draggable-image.dragging {
+    opacity: 0.5;
+    cursor: grabbing;
+}
+
+.delete-button {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: red;
+    color: white;
+    font-size: 14px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 20px;
+    cursor: pointer;
+    display: none;
+}
+
+.image-container:hover .delete-button {
+    display: block;
+}
+
+.logout-btn {
+    background-color: #dc3545; /* Red background */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #c82333; /* Darker red on hover */
+}
+
+.save-category-btn {
+    margin-top: 10px;
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.save-category-btn:hover {
+    background-color: #218838;
+}
+
+.edit-category-btn {
+    margin-top: 10px;
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: #ffc107;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.edit-category-btn:hover {
+    background-color: #e0a800;
+}
+
+.comments-section {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.comments-section h2 {
+    font-size: 22px;
+    color: #343a40;
+    margin-bottom: 15px;
+}
+
+.comments-list {
+    max-height: 300px;
+    overflow-y: auto; /* Add scroll for long comment lists */
+    margin-bottom: 20px;
+}
+
+.comment {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.comment p {
+    margin: 0;
+    font-size: 14px;
+    color: #495057;
+}
+
+.add-comment {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.comment-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 14px;
+    resize: vertical;
+    min-height: 80px;
+}
+
+.comment-input:focus {
+    outline: none;
+    border-color: #80bdff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.add-comment-btn {
+    align-self: flex-end;
+    padding: 10px 15px;
+    font-size: 14px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-comment-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Footer Component Styles */
+.footer {
+    background-color: #000000; /* Set footer background to black */
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    width: 100%;
+    font-size: 14px;
+    margin-top: 20px; /* Ensure spacing above the footer */
+}
+
+@media (max-width: 768px) {
+    .footer {
+        font-size: 12px; /* Reduce font size for smaller screens */
+        padding: 8px 0; /* Adjust padding */
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        font-size: 10px; /* Further reduce font size for very small screens */
+        padding: 6px 0; /* Adjust padding */
+    }
+}
+
+.login-btn {
+    display: block; /* Make the button block-level */
+    width: 100%; /* Full width */
+    background-color: #28a745; /* Green background */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    margin-top: 10px; /* Add spacing between buttons */
+}
+
+.login-btn:hover {
+    background-color: #218838; /* Darker green on hover */
+}
+
+/* Popup Component Styles */
+.popup {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    font-size: 16px;
+    animation: fadeInOut 3s ease-in-out;
+}
+
+.centered-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #28a745;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    font-size: 18px;
+    text-align: center;
+    animation: fadeInOut 3s ease-in-out;
+}
+
+.top-center-popup {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    font-size: 16px;
+    text-align: center;
+    animation: fadeInOut 2s ease-in-out;
+}
+
+@keyframes fadeInOut {
+    0% { opacity: 0; transform: translateY(-10px); }
+    10%, 90% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-10px); }
+}
+
+.styled-upload-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.styled-upload-btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Delete Button Styles for SinglePostPage */
+.delete-post-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #dc3545; /* Red background */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.delete-post-btn:hover {
+    background-color: #c82333; /* Darker red on hover */
+    transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+.delete-post-btn:active {
+    background-color: #a71d2a; /* Even darker red on click */
+    transform: scale(0.95); /* Slightly shrink on click */
+}
+
+/* Vertical Post Cards Styles */
+.posts-list {
+    display: flex;
+    flex-direction: column; /* Arrange posts vertically */
+    gap: 20px; /* Add spacing between posts */
+    margin-top: 20px;
+}
+
+.post-card-vertical {
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card-vertical:hover {
+    transform: translateY(-5px); /* Lift the card on hover */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); /* Add a stronger shadow */
+}
+
+.post-title {
+    font-size: 24px;
+    color: #343a40;
+    margin-bottom: 10px;
+}
+
+.post-content {
+    font-size: 16px;
+    color: #495057;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.post-meta {
+    font-size: 14px;
+    color: #6c757d;
+    margin-bottom: 5px;
+}
+
+/* Posts Filter Section Styles */
+.posts-filter-section {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.posts-filter-section .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.filter-dropdown {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.filter-dropdown:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Add hover effect for dropdown */
+.filter-dropdown:hover {
+    border-color: #0056b3;
+}
+
+/* Write Post Button Styles */
+.write-post-btn {
+    margin-top: 15px;
+    padding: 10px 15px;
+    font-size: 14px;
+    background-color: #28a745; /* Green background */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 100%; /* Full width */
+    text-align: center;
+}
+
+.write-post-btn:hover {
+    background-color: #218838; /* Darker green on hover */
+    transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+/* Pagination Styles */
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0; /* Add spacing above and below pagination */
+    gap: 10px;
+}
+
+.pagination-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.pagination-btn:hover {
+    background-color: #0056b3;
+}
+
+.pagination-btn.active {
+    background-color: #0056b3;
+    font-weight: bold;
+}
+
+.pagination-btn:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+/* Grid Layout for Posts */
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background-color: #1c1c1c; /* Dark background */
+}
+
+.post-card-grid {
+    background-color: #2c2c2c; /* Slightly lighter background for cards */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card-grid:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.post-image-container {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.post-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.post-content-container {
+    padding: 15px;
+    color: #ffffff; /* White text for content */
+}
+
+.post-category {
+    font-size: 14px;
+    color: #ffdd57; /* Highlighted category text */
+    margin-bottom: 5px;
+}
+
+.post-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.post-description {
+    font-size: 14px;
+    color: #d1d1d1; /* Slightly lighter text for description */
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .posts-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+/* Left-side Search and Category Dropdown Styles */
+.posts-layout {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box; /* Include padding in layout width */
+}
+
+.posts-left-section {
+    flex: 1;
+    max-width: 300px;
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: left;
+    box-sizing: border-box; /* Ensure padding is included in width */
+}
+
+.posts-left-section .form-group {
+    margin-bottom: 20px;
+}
+
+.posts-left-section label {
+    margin-bottom: 10px;
+    display: block;
+    font-weight: bold;
+    color: #495057;
+}
+
+.search-box {
+    width: 100%; /* Ensure the input stays within the container */
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box; /* Include padding in width calculation */
+}
+
+.search-box:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.search-btn {
+    margin-top: 10px;
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 100%; /* Ensure the button spans the full width */
+    box-sizing: border-box; /* Include padding in width calculation */
+}
+
+.search-btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+.posts-right-section {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
