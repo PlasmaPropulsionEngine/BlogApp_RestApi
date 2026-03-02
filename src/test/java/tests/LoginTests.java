@@ -7,7 +7,7 @@ import test_components.BaseTest;
 import wrapper.LoginPageResponce;
 
 public class LoginTests extends BaseTest{
-	//DDT	
+	//DDT or cause effect table
 //username t,password t
 //username t,password f		
 //username f,password t
