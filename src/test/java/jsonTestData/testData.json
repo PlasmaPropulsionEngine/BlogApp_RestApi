@@ -1,0 +1,22 @@
+[
+
+{
+"username":"demouser@gmail.com",
+"password":"test",
+"title":"testing",
+"content":"new blog added",
+"categoryName":"Education"
+},
+{
+"username":"demouser@gmail.com",
+"password":"test",
+"title":"testing",
+"content":"new blog added2",
+"categoryName":"Finance"
+
+}
+
+
+
+
+]

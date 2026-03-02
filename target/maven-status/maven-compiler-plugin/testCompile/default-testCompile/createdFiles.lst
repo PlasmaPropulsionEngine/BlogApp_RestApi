@@ -1,0 +1,11 @@
+tests\RegistrationTests.class
+extentReportConfiguration\ExtentReportConfiguration.class
+tests\CategoryPostTest.class
+test_components\BaseTest.class
+test_components\Listeners.class
+tests\LoginTests.class
+tests\StandAloneTest.class
+tests\StandAloneDataproviderTest.class
+test_components\BaseTest$1.class
+test_components\Retry.class
+tests\StandAlonePageObject.class

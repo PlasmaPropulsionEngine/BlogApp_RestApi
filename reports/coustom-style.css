@@ -1,0 +1,51 @@
+/* Change overall background */
+body {
+    background: linear-gradient(to right, #141e30, #243b55);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Header styling */
+.header {
+    background-color: #0f2027 !important;
+    color: #ffffff !important;
+}
+
+/* Report title */
+.report-name {
+    color: #00ffd5 !important;
+    font-size: 24px !important;
+    font-weight: bold;
+}
+
+/* Test passed */
+.status.pass {
+    background-color: #00c853 !important;
+    color: white !important;
+    font-weight: bold;
+}
+
+/* Test failed */
+.status.fail {
+    background-color: #d50000 !important;
+    color: white !important;
+    font-weight: bold;
+}
+
+/* Test skipped */
+.status.skip {
+    background-color: #ffab00 !important;
+    color: black !important;
+    font-weight: bold;
+}
+
+/* Card container */
+.card-panel {
+    border-radius: 12px !important;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.4) !important;
+}
+
+/* System info panel */
+.system-info {
+    background-color: #1c1c1c !important;
+    color: #ffffff !important;
+}

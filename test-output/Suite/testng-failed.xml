@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="test_components.Listeners"/>
+  </listeners>
+  <test thread-count="5" name="StandAloneTest(failed)">
+    <classes>
+      <class name="tests.StandAlonePageObject">
+        <methods>
+          <include name="endToEndTest"/>
+          <include name="stop"/>
+          <include name="launch"/>
+        </methods>
+      </class> <!-- tests.StandAlonePageObject -->
+      <class name="tests.RegistrationTests">
+        <methods>
+          <include name="stop"/>
+          <include name="launch"/>
+          <include name="registrationValidTest"/>
+        </methods>
+      </class> <!-- tests.RegistrationTests -->
+    </classes>
+  </test> <!-- StandAloneTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->

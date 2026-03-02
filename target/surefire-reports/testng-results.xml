@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-02T13:09:28 IST" name="Command line suite" finished-at="2026-03-02T13:10:55 IST" duration-ms="87019">
+    <groups>
+    </groups>
+    <test started-at="2026-03-02T13:09:28 IST" name="Command line test" finished-at="2026-03-02T13:10:55 IST" duration-ms="87019">
+      <class name="tests.StandAloneDataproviderTest">
+        <test-method is-config="true" signature="launch()[pri:0, instance:tests.StandAloneDataproviderTest@a4102b8]" started-at="2026-03-02T13:09:45 IST" name="launch" finished-at="2026-03-02T13:09:48 IST" duration-ms="2459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="endToEndDataProviderTest(java.util.HashMap)[pri:0, instance:tests.StandAloneDataproviderTest@a4102b8]" started-at="2026-03-02T13:09:48 IST" name="endToEndDataProviderTest" data-provider="dataset" finished-at="2026-03-02T13:10:09 IST" duration-ms="20857" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=test, title=testing, categoryName=Education, content=new blog added, username=demouser@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endToEndDataProviderTest -->
+        <test-method is-config="true" signature="stop()[pri:0, instance:tests.StandAloneDataproviderTest@a4102b8]" started-at="2026-03-02T13:10:09 IST" name="stop" finished-at="2026-03-02T13:10:09 IST" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stop -->
+        <test-method is-config="true" signature="launch()[pri:0, instance:tests.StandAloneDataproviderTest@a4102b8]" started-at="2026-03-02T13:10:09 IST" name="launch" finished-at="2026-03-02T13:10:11 IST" duration-ms="2144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="endToEndDataProviderTest(java.util.HashMap)[pri:0, instance:tests.StandAloneDataproviderTest@a4102b8]" started-at="2026-03-02T13:10:11 IST" name="endToEndDataProviderTest" data-provider="dataset" finished-at="2026-03-02T13:10:36 IST" duration-ms="25164" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=test, title=testing, categoryName=Finance, content=new blog added2, username=demouser@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endToEndDataProviderTest -->
+        <test-method is-config="true" signature="stop()[pri:0, instance:tests.StandAloneDataproviderTest@a4102b8]" started-at="2026-03-02T13:10:36 IST" name="stop" finished-at="2026-03-02T13:10:37 IST" duration-ms="222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stop -->
+      </class> <!-- tests.StandAloneDataproviderTest -->
+      <class name="tests.StandAloneTest">
+        <test-method signature="standAloneTest()[pri:0, instance:tests.StandAloneTest@11dc3715]" started-at="2026-03-02T13:10:37 IST" name="standAloneTest" finished-at="2026-03-02T13:10:55 IST" duration-ms="18947" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- standAloneTest -->
+      </class> <!-- tests.StandAloneTest -->
+      <class name="tests.CategoryPostTest">
+        <test-method is-config="true" signature="launch()[pri:0, instance:tests.CategoryPostTest@50a7bc6e]" started-at="2026-03-02T13:09:29 IST" name="launch" finished-at="2026-03-02T13:09:33 IST" duration-ms="4459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="categorySeletionTest()[pri:0, instance:tests.CategoryPostTest@50a7bc6e]" started-at="2026-03-02T13:09:33 IST" name="categorySeletionTest" description="category wise post present on page" finished-at="2026-03-02T13:09:45 IST" duration-ms="11896" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- categorySeletionTest -->
+        <test-method is-config="true" signature="stop()[pri:0, instance:tests.CategoryPostTest@50a7bc6e]" started-at="2026-03-02T13:09:45 IST" name="stop" finished-at="2026-03-02T13:09:45 IST" duration-ms="115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stop -->
+      </class> <!-- tests.CategoryPostTest -->
+    </test> <!-- Command line test -->
+  </suite> <!-- Command line suite -->
+</testng-results>
